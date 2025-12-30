@@ -82,6 +82,9 @@ function VerifyOtp() {
             <p className="text-slate-500 mt-2">
                 We've sent a code to <span className="font-semibold text-slate-700">{email || "your email"}</span>
             </p>
+            <p className="text-amber-600 text-sm mt-3 p-2 bg-amber-50 rounded-lg border border-amber-200">
+                💡 <strong>Tip:</strong> If you don't see the email, please check your <strong>Spam</strong> or <strong>Junk</strong> folder.
+            </p>
         </div>
 
         <form onSubmit={handleVerify} className="space-y-6">
