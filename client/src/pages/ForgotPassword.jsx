@@ -43,6 +43,9 @@ function ForgotPassword() {
             <p className="text-slate-500 mt-2">
                 Enter your email address and we'll send you a code to reset your password.
             </p>
+            <p className="text-amber-600 text-sm mt-3 p-2 bg-amber-50 rounded-lg border border-amber-200">
+                💡 <strong>Tip:</strong> If you don't see the email, please check your <strong>Spam</strong> or <strong>Junk</strong> folder.
+            </p>
         </div>
 
         <form onSubmit={handleSendOtp} className="space-y-6">
